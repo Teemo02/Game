@@ -1,0 +1,2 @@
+package com.example.myconvenience;
+public class TestEarlyCash { public static void main(String[] args){ GameData g=new GameData();g.debt=50000000;for(int id:new int[]{38,49,84,86,94}){g.day=31;long old=EventData.options(g,id).get(0).cash;g.day=30;long now=EventData.options(g,id).get(0).cash;if(now!=Math.round(old*1.15))throw new AssertionError(id+": "+old+" / "+now);}System.out.println("Early cash OK");}}
